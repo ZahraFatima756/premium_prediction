@@ -1,0 +1,15 @@
+# Ignore the virtual environment folders
+Include/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+myenv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore local environment variables or OS files
+.env
+.DS_Store
